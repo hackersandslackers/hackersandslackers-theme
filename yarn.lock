@@ -827,10 +827,10 @@
     "@babel/helper-string-parser" "^8.1.8"
     "@babel/helper-validator-identifier" "^8.1.8"
 
-"@colordx/core@^7.5.0":
-  version "7.5.0"
-  resolved "https://registry.yarnpkg.com/@colordx/core/-/core-7.5.0.tgz#d51446a5dc41d8d81d487dc9f168ffed8a37931c"
-  integrity sha512-RikRlLV2j5QR6Jj5NrJn/CxqZzuWgfya/OuDLng7ZG/ZYQ73drvDGjE0ad8oNk/02/E3W8kQv0hL5LjIK2H0/g==
+"@colordx/core@^7.6.0":
+  version "7.6.0"
+  resolved "https://registry.yarnpkg.com/@colordx/core/-/core-7.6.0.tgz#ec8fe397a49e7f822242b4791f1ac2523aca1a27"
+  integrity sha512-I0GzHX+4cH2kbCBk/qwbghnlKnmURE8X3TcSPPHpuwHnmIRQkusoll//W6gnXA19xcSe0uxxgm7t4MtU3KY71g==
 
 "@csstools/css-tokenizer@^4.0.2", "@csstools/css-tokenizer@^4.0.3":
   version "4.0.3"
@@ -1282,7 +1282,7 @@ callsites@^3.0.0:
   resolved "https://registry.yarnpkg.com/callsites/-/callsites-3.1.0.tgz#b3630abd8943432f54b3f0519238e33cd7df2f73"
   integrity sha512-P8BjAsXvZS+VIDUI11hHCQEv74YT67YUi5JJFNWIqL235sBmjX4+qx9Muvls5ivyNENctx46xQLQ3aTuE7ssaQ==
 
-caniuse-lite@^1.0.30001826, caniuse-lite@^1.0.30001832:
+caniuse-lite@^1.0.30001826, caniuse-lite@^1.0.30001835:
   version "1.0.30001835"
   resolved "https://registry.yarnpkg.com/caniuse-lite/-/caniuse-lite-1.0.30001835.tgz#531bb9317d0e57b67c7eb6c8a2b433a63f8f1801"
   integrity sha512-IG9v1v4TDMba/t3JZ1D1z1N+t2WIkFg3OnHbYwKR0tgbFbDK86BjYKUF1tPV4AzSESzvrSEDCPHvNs6oL5oyww==
@@ -1352,15 +1352,15 @@ css-loader@^7.1.2:
     postcss-value-parser "^4.2.0"
     semver "^7.6.3"
 
-cssnano@10.1.1:
-  version "10.1.1"
-  resolved "https://registry.yarnpkg.com/cssnano/-/cssnano-10.1.1.tgz#eb572cdf73e4d53598d5ed3684bbea8b4cd3902e"
-  integrity sha512-zYenkTu+/EP6oYn48ysClhPMxBRBTgyUqUS7kVLdnFVFDNDJAg7FyYKoRfdqobK+j0TVe19juq61CgtUfO2uXw==
+cssnano@10.2.0:
+  version "10.2.0"
+  resolved "https://registry.yarnpkg.com/cssnano/-/cssnano-10.2.0.tgz#372e7f75b591cb012fbcaf39a11531c1841be821"
+  integrity sha512-iQ8qnfSw30+Yc1hVCgLHw90YFozZD9AQ4DsoIBhcPP94senvwNeBaBv2XcXytnlymE3h3ndUDP+jSI5r1VSVTw==
   dependencies:
-    "@colordx/core" "^7.5.0"
+    "@colordx/core" "^7.6.0"
     "@csstools/css-tokenizer" "^4.0.3"
     browserslist "^4.29.6"
-    caniuse-lite "^1.0.30001832"
+    caniuse-lite "^1.0.30001835"
     postcss-calc "^11.3.0"
 
 debug@^4.3.1:
